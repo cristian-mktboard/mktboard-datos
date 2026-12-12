@@ -1,25 +1,25 @@
 {
- "generado": "2026-12-11T08:21-03:00",
+ "generado": "2026-12-12T08:40-03:00",
  "fuentes": {
   "Riesgo país · argentinadatos": {
    "ok": true,
-   "ultimo": "2026-12-09",
-   "seg": 0.5
+   "ultimo": "2026-12-10",
+   "seg": 0.3
   },
   "Dólar CCL · argentinadatos": {
    "ok": true,
-   "ultimo": "2026-12-09",
-   "seg": 0.2
+   "ultimo": "2026-12-11",
+   "seg": 0.3
   },
   "Dólar MEP · argentinadatos": {
    "ok": true,
-   "ultimo": "2026-12-09",
-   "seg": 0.2
+   "ultimo": "2026-12-11",
+   "seg": 0.3
   },
   "Dólar oficial · argentinadatos": {
    "ok": true,
-   "ultimo": "2026-12-09",
-   "seg": 0.2
+   "ultimo": "2026-12-11",
+   "seg": 0.3
   },
   "Inflación INDEC · argentinadatos": {
    "ok": true,
@@ -34,111 +34,111 @@
   "Confianza en el Gobierno · argentinadatos": {
    "ok": true,
    "ultimo": "2026-11-01",
-   "seg": 0.2
+   "seg": 0.3
   },
   "Dólar mayorista · BCRA": {
    "ok": true,
-   "ultimo": "2026-12-10",
-   "seg": 2.0
+   "ultimo": "2026-12-11",
+   "seg": 0.9
   },
   "CER · BCRA": {
    "ok": true,
-   "ultimo": "2026-12-11",
-   "seg": 1.0
+   "ultimo": "2026-12-12",
+   "seg": 1.3
   },
   "TAMAR bancos privados · BCRA": {
    "ok": true,
-   "ultimo": "2026-12-09",
-   "seg": 0.5
+   "ultimo": "2026-12-10",
+   "seg": 0.3
   },
   "Reservas · BCRA": {
    "ok": true,
-   "ultimo": "2026-12-04",
-   "seg": 0.3
+   "ultimo": "2026-12-09",
+   "seg": 0.4
   },
   "Compras netas de divisas · BCRA": {
    "ok": true,
-   "ultimo": "2026-12-03",
-   "seg": 0.3
+   "ultimo": "2026-12-04",
+   "seg": 0.4
   },
   "Préstamos al sector privado en pesos · BCRA": {
    "ok": true,
-   "ultimo": "2026-12-03",
+   "ultimo": "2026-12-04",
    "seg": 0.4
   },
   "BADLAR bancos privados · BCRA": {
    "ok": true,
-   "ultimo": "2026-12-09",
-   "seg": 0.3
+   "ultimo": "2026-12-10",
+   "seg": 0.4
   },
   "EMAE · datos.gob.ar (INDEC)": {
    "ok": true,
    "ultimo": "2026-08-01",
-   "seg": 1.5
+   "seg": 1.0
   },
   "Acciones panel líder · data912": {
    "ok": true,
-   "ultimo": "2026-12-10",
-   "seg": 10.8
+   "ultimo": "2026-12-11",
+   "seg": 7.0
   },
   "CEDEARs SPY y GLD · data912 (o subyacente × CCL)": {
    "ok": true,
-   "ultimo": "2026-12-10",
-   "seg": 1.6
+   "ultimo": "2026-12-11",
+   "seg": 1.3
   },
   "Bonos AL30D y GD30D · data912": {
    "ok": true,
-   "ultimo": "2026-12-10",
-   "seg": 0.1
+   "ultimo": "2026-12-11",
+   "seg": 1.9
   },
   "Treasuries 3 meses a 10 años · FRED o Tesoro de EE.UU.": {
    "ok": true,
-   "ultimo": "2026-12-10",
-   "seg": 57.3
+   "ultimo": "2026-12-11",
+   "seg": 57.7
   },
   "S&P 500 · Yahoo": {
    "ok": true,
-   "ultimo": "2026-12-10",
-   "seg": 0.2
+   "ultimo": "2026-12-11",
+   "seg": 0.1
   },
   "VIX · Yahoo": {
    "ok": true,
    "ultimo": "2026-12-11",
-   "seg": 0.2
+   "seg": 0.1
   },
   "Brasil (EWZ) · Yahoo": {
    "ok": true,
-   "ultimo": "2026-12-10",
-   "seg": 0.2
+   "ultimo": "2026-12-11",
+   "seg": 0.1
   },
   "Precios en vivo de letras y bonos · data912": {
    "ok": true,
    "ultimo": null,
-   "seg": 1.2
+   "seg": 0.3
   },
   "Pagos finales de LECAP · rendimientos-ar": {
    "ok": true,
    "ultimo": null,
-   "seg": 0.2
+   "seg": 0.1
   },
   "Cálculos de mercado (LECAP, LELINK, AO27/AO28)": {
    "ok": true,
-   "ultimo": "2026-12-11"
+   "ultimo": "2026-12-12"
   },
   "Historia larga · S&P 500, SPY, VIX, oro y Treasury 10 años (Yahoo)": {
    "ok": true,
    "ultimo": "2026-12-11",
-   "seg": 1.5
+   "seg": 1.1
   },
   "ADRs argentinos · Yahoo (historia larga)": {
    "ok": true,
-   "ultimo": "2026-12-10",
-   "seg": 3.5
+   "ultimo": "2026-12-11",
+   "seg": 2.4
   },
   "Historia larga · BADLAR, mayorista y CER desde 2002 (BCRA)": {
    "ok": true,
-   "ultimo": "2026-12-11",
-   "seg": 4.0
+   "ultimo": "2026-12-12",
+   "seg": 6.7
   },
   "CER publicado por adelantado · BCRA": {
    "ok": true,
@@ -147,16 +147,16 @@
   },
   "Futuro: tasas base, mercado y episodios": {
    "ok": true,
-   "ultimo": "2026-12-11"
+   "ultimo": "2026-12-12"
   },
   "Historia larga · dólar CCL y blue (argentinadatos)": {
    "ok": true,
-   "ultimo": "2026-12-09",
-   "seg": 0.7
+   "ultimo": "2026-12-11",
+   "seg": 0.6
   },
   "Cartera: series semanales desde 2002": {
    "ok": true,
-   "ultimo": "2026-12-10",
+   "ultimo": "2026-12-11",
    "desde": "2002-03-08"
   }
  }
